@@ -1,0 +1,11 @@
+[project]
+name = "timeless-beschwerde-agent"
+version = "1.0.0"
+description = "Beschwerde-Agent der New Horizon GmbH (Timeless.investments): pro Beschwerde ein neuer Fall mit Pruefbericht."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
